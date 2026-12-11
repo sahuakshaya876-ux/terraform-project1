@@ -1,5 +1,5 @@
 resource "aws_elb" "bar" {
-  name               = "akshu-terraform-elb33"
+  name               = "anshuuu-terraform-elb39873"
   availability_zones = ["eu-west-3a", "eu-west-3b"]
 
  security_groups = [aws_security_group.five.id]
