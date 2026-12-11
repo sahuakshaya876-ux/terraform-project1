@@ -1,14 +1,14 @@
 
 provider "aws" {
-region = "ap-south-1"
+region = "eu-west-3"
 }
 
 resource "aws_instance" "one" {
-  ami             = "ami-090d68841c2a28756"
+  ami             = "ami-007cec73e19d815e5"
   instance_type   = "t3.micro"
   key_name        = "key1"
   vpc_security_group_ids = [aws_security_group.five.id]
-  availability_zone = "ap-south-1a"
+  availability_zone = "eu-west-3a"
   user_data       = <<EOF
 #!/bin/bash
 sudo -i
@@ -22,11 +22,11 @@ EOF
 }
 
 resource "aws_instance" "two" {
-  ami             = "ami-090d68841c2a28756"
+  ami             = "ami-007cec73e19d815e5"
   instance_type   = "t3.micro"
   key_name        = "key1"
   vpc_security_group_ids = [aws_security_group.five.id]
-  availability_zone = "ap-south-1b"
+  availability_zone = "eu-west-3b"
   user_data       = <<EOF
 #!/bin/bash
 sudo -i
@@ -40,29 +40,29 @@ EOF
 }
 
 resource "aws_instance" "three" {
-  ami             = "ami-090d68841c2a28756"
+  ami             = "ami-007cec73e19d815e5"
   instance_type   = "t3.micro"
   key_name        = "key1"
   vpc_security_group_ids = [aws_security_group.five.id]
-  availability_zone = "ap-south-1a"
+  availability_zone = "eu-west-3a"
   tags = {
     Name = "app-server-1"
   }
 }
 
 resource "aws_instance" "four" {
-  ami             = "ami-090d68841c2a28756"
+  ami             = "ami-007cec73e19d815e5"
   instance_type   = "t3.micro"
   key_name        = "key1"
   vpc_security_group_ids = [aws_security_group.five.id]
-  availability_zone = "ap-south-1b"
+  availability_zone = "eu-west-3b"
   tags = {
     Name = "app-server-2"
   }
 }
 
 resource "aws_security_group" "five" {
-  name = "elb-sg12435895"
+  name = "elb-sg1243589522"
   ingress {
     from_port   = 22
     to_port     = 22
@@ -86,7 +86,7 @@ resource "aws_security_group" "five" {
 }
 
 resource "aws_s3_bucket" "six" {
-  bucket = "terrajenkins12345678934"
+  bucket = "anishh12345678934"
 }
 
 resource "aws_iam_user" "seven" {
@@ -101,7 +101,7 @@ default = ["user111", "user222", "user333", "user444"]
 }
 
 resource "aws_ebs_volume" "eight" {
- availability_zone = "ap-south-1a"
+ availability_zone = "eu-west-3a"
   size = 40
   tags = {
     Name = "ebs-10124"
