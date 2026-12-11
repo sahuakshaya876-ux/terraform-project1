@@ -6,7 +6,7 @@ region = "eu-west-3"
 resource "aws_instance" "one" {
   ami             = "ami-007cec73e19d815e5"
   instance_type   = "t3.micro"
-  key_name        = "akshu"
+  key_name        = "aksha"
   vpc_security_group_ids = [aws_security_group.five.id]
   availability_zone = "eu-west-3a"
   user_data       = <<EOF
@@ -24,7 +24,7 @@ EOF
 resource "aws_instance" "two" {
   ami             = "ami-007cec73e19d815e5"
   instance_type   = "t3.micro"
-  key_name        = "akshu"
+  key_name        = "aksha"
   vpc_security_group_ids = [aws_security_group.five.id]
   availability_zone = "eu-west-3b"
   user_data       = <<EOF
@@ -42,7 +42,7 @@ EOF
 resource "aws_instance" "three" {
   ami             = "ami-007cec73e19d815e5"
   instance_type   = "t3.micro"
-  key_name        = "akshu"
+  key_name        = "aksha"
   vpc_security_group_ids = [aws_security_group.five.id]
   availability_zone = "eu-west-3a"
   tags = {
@@ -53,7 +53,7 @@ resource "aws_instance" "three" {
 resource "aws_instance" "four" {
   ami             = "ami-007cec73e19d815e5"
   instance_type   = "t3.micro"
-  key_name        = "akshu"
+  key_name        = "aksha"
   vpc_security_group_ids = [aws_security_group.five.id]
   availability_zone = "eu-west-3b"
   tags = {
